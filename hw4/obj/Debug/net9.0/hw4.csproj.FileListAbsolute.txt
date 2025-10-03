@@ -1,0 +1,14 @@
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.AssemblyInfoInputs.cache
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.AssemblyInfo.cs
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.csproj.CoreCompileInputs.cache
+/Users/dbldott/Desktop/templates/hw4/hw4/bin/Debug/net9.0/hw4
+/Users/dbldott/Desktop/templates/hw4/hw4/bin/Debug/net9.0/hw4.deps.json
+/Users/dbldott/Desktop/templates/hw4/hw4/bin/Debug/net9.0/hw4.runtimeconfig.json
+/Users/dbldott/Desktop/templates/hw4/hw4/bin/Debug/net9.0/hw4.dll
+/Users/dbldott/Desktop/templates/hw4/hw4/bin/Debug/net9.0/hw4.pdb
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.dll
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/refint/hw4.dll
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.pdb
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/hw4.genruntimeconfig.cache
+/Users/dbldott/Desktop/templates/hw4/hw4/obj/Debug/net9.0/ref/hw4.dll
